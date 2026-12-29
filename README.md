@@ -3,6 +3,17 @@ ESP32 optical pulse and motion sensing using MAX30102 and MPU6050.
 
 ![Wiring overview](hardware/circuit-diagram.svg)
 
+## Components Required
+
+| Quantity | Component | Purpose |
+| --- | --- | --- |
+| 1 | ESP32 DevKit | Controller |
+| 1 | MAX30102 breakout (3.3 V logic compatible) | Optical pulse sensing |
+| 1 | MPU6050 breakout (3.3 V logic compatible) | Motion sensing |
+| 2, if absent | Appropriate I²C pull-up resistors to 3.3 V | SDA/SCL pull-ups |
+| 1 | Enclosed USB power bank and cable | Low-voltage power |
+| As needed | Jumper wires / secure module mounting | Bench connections |
+
 ## Features
 Optical beat detection, smoothed experimental BPM, contact threshold, stale pulse suppression, acceleration and gyroscope based stillness detection, serial output.
 
